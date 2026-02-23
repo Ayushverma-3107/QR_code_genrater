@@ -1,0 +1,3 @@
+qrcode
+streamlit</content>
+<parameter name="filePath">c:\Users\Raaj\Desktop\Python project\QR_code_genrater\requirements.txt
